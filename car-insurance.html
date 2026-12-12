@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>כספת מושגי ביטוח והשכרת רכב</title>
+  <style>
+    :root { --bg:#0f172a; --card:#1e293b; --text:#f1f5f9; --muted:#94a3b8; --accent:#38bdf8; --ok:#22c55e; --warn:#f59e0b; --border:#334155; }
+    @media (prefers-color-scheme: light) {
+      :root { --bg:#f8fafc; --card:#ffffff; --text:#0f172a; --muted:#475569; --accent:#0284c7; --ok:#16a34a; --warn:#d97706; --border:#e2e8f0; }
+    }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:system-ui,-apple-system,sans-serif; background:var(--bg); color:var(--text); line-height:1.6; padding:16px; }
+    .wrap { max-width:900px; margin:0 auto; }
+    h1 { font-size:1.6rem; margin:0 0 8px; }
+    .sub { color:var(--muted); margin:0 0 20px; font-size:.95rem; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:18px; margin-bottom:18px; }
+    h2 { font-size:1.15rem; margin:0 0 12px; color:var(--accent); }
+    table { width:100%; border-collapse:collapse; font-size:.92rem; }
+    th, td { text-align:right; padding:10px 8px; border-bottom:1px solid var(--border); vertical-align:top; }
+    th { color:var(--muted); font-weight:600; }
+    code { background:rgba(148,163,184,.18); padding:2px 6px; border-radius:6px; font-size:.88em; direction:ltr; unicode-bidi:embed; }
+    ul { margin:0; padding-right:20px; }
+    li { margin-bottom:8px; }
+    .tag-ok { color:var(--ok); font-weight:700; }
+    .tag-warn { color:var(--warn); font-weight:700; }
+    a { color:var(--accent); text-decoration:none; }
+    .back { display:inline-block; margin-bottom:14px; font-size:.9rem; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="./index.html">← חזרה לדף הטיול</a>
+    <h1>כספת מושגי ביטוח והשכרת רכב</h1>
+    <p class="sub">מדריך מהיר לזיהוי ראשי תיבות, מה חובה ומה מיותר בדלפק בארה"ב, באירופה ובאירלנד.</p>
+
+    <div class="card">
+      <h2>1. נזק וגניבה לרכב השכור</h2>
+      <table>
+        <thead>
+          <tr><th>מושג</th><th>מה זה אומר בפועל</th><th>מתי חובה?</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><code>CDW</code></td><td>Collision Damage Waiver: כיסוי נזק מתאונה לרכב השכור (לרוב ללא שמשות, צמיגים ומרכב תחתון).</td><td>תמיד. באירופה כלול לרוב; בארה"ב לרוב לא כלול באתרים אמריקאיים.</td></tr>
+          <tr><td><code>LDW</code></td><td>Loss Damage Waiver: שילוב של CDW + גניבה (TP). המונח הנפוץ בארה"ב.</td><td>תמיד בארה"ב (כלול ב-0 השתתפות עצמית בהנחת גוגל ב-Avis).</td></tr>
+          <tr><td><code>TP / TW</code></td><td>Theft Protection: כיסוי לגניבת הרכב השכור.</td><td>תמיד (לרוב חלק מ-LDW).</td></tr>
+          <tr><td><code>Excess / Deductible</code></td><td>השתתפות עצמית: הסכום המקסימלי שמשלמים מכיסך בכל אירוע נזק.</td><td>שואפים ל-0 דרך תעריף גוגל או ביטוח חיצוני.</td></tr>
+          <tr><td><code>SCDW / Super Cover</code></td><td>ביטול השתתפות עצמית יקר שמוכרים בדלפק.</td><td>מיותר אם כבר יש LDW ב-0 השתתפות עצמית או ביטוח חיצוני.</td></tr>
+          <tr><td><code>WUG + Roof</code></td><td>Wheels, Undercarriage, Glass + גג: שמשות, צמיגים, מרכב תחתון וגג.</td><td>מוחרגים לרוב ב-CDW אירופי בסיסי; כלולים בביטוחי Excess חיצוניים.</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="card">
+      <h2>2. צד ג' ונזקי גוף (קריטי בארה"ב)</h2>
+      <table>
+        <thead>
+          <tr><th>מושג</th><th>מה זה אומר בפועל</th><th>מתי חובה?</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><code>TPL</code></td><td>Third Party Liability: ביטוח צד ג' חובה בסיסי. באירופה התקרה גבוהה; בארה"ב המינימום החוקי נמוך מאוד.</td><td>בארה"ב לא מספיק לבד.</td></tr>
+          <tr><td><code>SLI / ALI / LIS / SLP / EP</code></td><td>הרחבת צד ג' לארה"ב וקנדה עד 1,000,000 דולר. אותו מוצר בשמות שונים לפי חברה: <code>SLI</code> (גנרי), <code>ALI</code> (Avis/Budget), <code>LIS</code> (Hertz), <code>SLP / EP</code> (Enterprise/National/Alamo).</td><td><span class="tag-warn">חובה בארה"ב.</span> בקליפורניה חברת ההשכרה לא חייבת לכלול צד ג' ראשוני, ולכן חובה לקנות כיסוי ראשוני (כמו ALI ישירות ב-Avis) ולא Top-Up חיצוני בלבד.</td></tr>
+          <tr><td><code>UMP</code></td><td>הגנה מפני נהג פוגע ללא ביטוח בארה"ב (לרוב כלול בתוך SLI/ALI).</td><td>מומלץ בארה"ב.</td></tr>
+          <tr><td><code>PAI / PEC</code></td><td>תאונות אישיות (PAI) וחפצים אישיים ברכב (PEC).</td><td>מיותר אם יש ביטוח נסיעות.</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="card">
+      <h2>3. עמלות ותוספות נפוצות בדלפק</h2>
+      <ul>
+        <li><strong>שירותי דרך (<code>RAP / RSA / RSN</code>):</strong> גרירה, מפתח אבוד, מצבר ותדלוק שגוי. לרוב מיותר.</li>
+        <li><strong>דמי השבתה ועמלת טיפול (<code>Loss of Use / Admin Fee</code>):</strong> חיוב על ימי מוסך וטיפול בתביעה.</li>
+        <li><strong>מועדוני רכב שיתופיים באירלנד (<code>DEW</code>):</strong> המונח של GoCar להקטנת השתתפות עצמית (ביטוחים חיצוניים מחריגים רכבים שיתופיים).</li>
+        <li><strong>רישיון בינלאומי (<code>IDP</code>):</strong> תרגום רשמי לרישיון הפלסטיק.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>4. צ'קליסט דלפק Avis ב-LAX</h2>
+      <ul>
+        <li><span class="tag-ok">לבקש בדלפק:</span> להוסיף <strong>רק <code>ALI</code></strong> (צד ג' מוגדל).</li>
+        <li><span class="tag-warn">לסרב בדלפק:</span> <code>LDW</code> (כבר כלול ב-0 השתתפות עצמית בהנחת גוגל), <code>PAI</code>, <code>PEC</code>, <code>RSN</code>, <code>GPS</code> ו-<code>Fuel Plans</code>.</li>
+        <li><strong>מסמכים להצגה:</strong> רישיון נהיגה ישראלי, דרכון לא-אמריקאי, כרטיס אשראי רגיל (לא Debit) ותג עובד גוגל.</li>
+        <li><strong>תנאי החזרה:</strong> מדיניות <code>Full to Full</code>, ק"מ ללא הגבלה, מרווח איחור חינמי של 29 דקות בלבד.</li>
+      </ul>
+    </div>
+  </div>
+</body>
+</html>
